@@ -1,0 +1,6 @@
+{
+  "name": "Punto Paleta",
+  "description": "Sistema web de control de inventario y punto de venta para paletas y nieves Skala Ice.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
